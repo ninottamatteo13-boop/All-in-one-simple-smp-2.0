@@ -1,0 +1,23 @@
+name: AllInOne
+version: '1.0'
+main: it.allinone.AllInOne
+api-version: '1.21.11'
+commands:
+  rtp: { description: Teletrasporto casuale }
+  spawn: { description: Vai allo spawn }
+  home: { description: Le tue home, aliases: [homes] }
+  sethome: { description: Imposta una home, usage: "/sethome [1-3]" }
+  delhome: { description: Cancella una home, usage: "/delhome <1-3>" }
+  tpa: { description: Chiedi di teletrasportarti, usage: "/tpa <giocatore>" }
+  tpahere: { description: Chiedi a un giocatore di venire da te, usage: "/tpahere <giocatore>" }
+  tpaccept: { description: Accetta una richiesta, aliases: [tpyes] }
+  tpdeny: { description: Rifiuta una richiesta, aliases: [tpno] }
+  tpacancel: { description: Annulla le tue richieste }
+  msg: { description: Messaggio privato, usage: "/msg <giocatore> <testo>", aliases: [tell, w] }
+  r: { description: Rispondi, usage: "/r <testo>", aliases: [reply] }
+  team: { description: Comandi dei team, aliases: [clan] }
+  tc: { description: Chat del team, usage: "/tc [testo]" }
+  sb: { description: Mostra o nasconde la scoreboard }
+  settings: { description: Le tue impostazioni, aliases: [impostazioni] }
+  tpauto: { description: Accetta le richieste /tpa in automatico }
+  owner: { description: Dà o toglie il rank OWNER, usage: "/owner <giocatore>" }

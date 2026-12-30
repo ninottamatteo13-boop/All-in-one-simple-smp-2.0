@@ -1,0 +1,21 @@
+combat:
+  secondi: 20
+  messaggio-fine: "Non sei più in combattimento"
+teletrasporto:
+  attesa-secondi: 3      # 0 = istantaneo
+rtp:
+  raggio: 2000
+spawn:
+  mondo: world
+  x: 0
+  z: 0
+  y: -1000               # -1000 = automatico (in superficie)
+tpa:
+  scadenza-secondi: 60
+team:
+  max-membri: 8
+  lunghezza-nome: 16
+  nome-in-chat: true
+  nome-sopra-testa: true
+scoreboard:
+  titolo: "YoutuberSMP"
